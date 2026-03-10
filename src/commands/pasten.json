@@ -1,0 +1,21 @@
+{
+    "PASTEN": {
+        "summary": "Returns the best number.",
+        "complexity": "O(1)",
+        "group": "generic",
+        "since": "1.0.0",
+        "arity": -1,
+        "function": "pastenCommand",
+        "command_flags": [
+            "WRITE"
+        ],
+        "acl_categories": [
+            "KEYSPACE"
+        ],
+        "reply_schema": {
+            "description": "the best number",
+            "type": "integer",
+            "minimum": 0
+        }
+    }
+}

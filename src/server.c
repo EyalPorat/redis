@@ -2192,6 +2192,7 @@ void createSharedObjects(void) {
 
     /* Shared command names */
     shared.del = createStringObject("DEL",3);
+    shared.pasten = createStringObject("PASTEN",3);
     shared.unlink = createStringObject("UNLINK",6);
     shared.rpop = createStringObject("RPOP",4);
     shared.lpop = createStringObject("LPOP",4);
